@@ -1,21 +1,8 @@
 <template>
-  <div>
+  <div class="flex min-h-screen flex-col">
     <main>
-      <header>
-        this is header
-      </header>
-      <!-- when having transitions for pages and using layouts sometimes
-        the content or the slot spawns below the footer to prevent one can add a layout transition
-        or perhaps add a wrapper like i did below this solved the issue
-
-        solution - wrapper or layout transition
-      -->
-      <div>
-        <slot />
-      </div>
-      <footer>
-        this is footer
-      </footer>
+      <AppNavBar />
+      <slot />
     </main>
   </div>
 </template>
